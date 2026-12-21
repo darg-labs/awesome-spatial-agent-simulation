@@ -1,10 +1,27 @@
+<p align="center"><img src="assets/banner.svg" alt="awesome-spatial-agent-simulation: Simulating many agents that move and interact in space. A crowd crosses a plaza around pillars while a robot weaves through it." width="100%"></p>
+
 # Awesome Spatial Agent Simulation
 
-A curated list of open source frameworks, simulators, reinforcement-learning environments, datasets and papers for simulating many agents that move and interact in space, and for learning in such simulations.
+**A curated list of open source frameworks, simulators, reinforcement-learning environments, datasets and papers for simulating many agents that move and interact in space, and for learning in such simulations.**
+
+[![Links](https://github.com/darg-labs/awesome-spatial-agent-simulation/actions/workflows/links.yml/badge.svg)](https://github.com/darg-labs/awesome-spatial-agent-simulation/actions/workflows/links.yml)
+
+[Contents](#contents) · [Disclosure](#disclosure) · [Contributing](#contributing) · [Suggest an entry](https://github.com/darg-labs/awesome-spatial-agent-simulation/issues/new?template=new-entry.yml) · [Discussions](https://github.com/orgs/darg-labs/discussions) · [Data (CSV)](data/corpus.csv)
+
+**Part of the Darg Labs physical-AI corpus.** The other six lists: [Robot foundation models](https://github.com/darg-labs/awesome-robot-foundation-models) · [Robot learning environments](https://github.com/darg-labs/awesome-robot-learning-environments) · [Robot safety](https://github.com/darg-labs/awesome-robot-safety) · [Industrial AI](https://github.com/darg-labs/awesome-industrial-ai) · [Edge robot perception](https://github.com/darg-labs/awesome-edge-robot-perception) · [Warehouse simulation](https://github.com/darg-labs/awesome-warehouse-simulation).
 
 Many questions about people, robots and vehicles depend on how large numbers of individuals move through a shared space and react to one another: how a crowd leaves a station, how a robot should pass people in a corridor, how drivers merge, or how a town of simulated residents organises its day. **Agent-based modelling frameworks** give each individual its own state and rules on a grid, a continuous plane, a network or a map. **Pedestrian and crowd simulators** implement locomotion models such as the social force model and reciprocal collision avoidance. **Social navigation** tools place a robot among simulated people and score how it behaves. **Multi-agent reinforcement-learning environments** and **driving simulators** turn these worlds into training and benchmark tasks, **traffic and mobility simulators** scale them up to whole road networks and cities, and a newer group of projects drives agents with **large language models**. This list collects open projects in each of these areas, plus trajectory datasets and the papers behind them.
 
 Entries are ordered alphabetically within each section. Entries marked "(maintained by the list authors)" are disclosed in [Disclosure](#disclosure).
+
+**Legend.** Notes in brackets at the end of an entry:
+
+| Note | Meaning |
+|---|---|
+| *(maintained by the list authors)* | A Darg Labs project or list; see [Disclosure](#disclosure). |
+| *(archived)* | The repository is read-only; it is kept as a reference work. |
+| *non-commercial* | The code, weights or data may not be used commercially. Check the terms before use. |
+| *other licence named* | The project is under a licence such as the Academic Free License; check it before reuse. |
 
 ## Contents
 
@@ -21,6 +38,8 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [Related lists](#related-lists)
 
 ## Agent-based modelling frameworks
+
+*Libraries for building models in which each individual has its own state and rules.*
 
 - [ABSESpy](https://github.com/SongshGeoLab/ABSESpy) - Python framework, built as an extension of Mesa, for agent-based models of social-ecological systems in which agents interact with raster and vector spaces.
 - [AgentPy](https://github.com/jofmi/agentpy) - Python framework for building and analysing agent-based models, with grid and continuous spaces, networks, experiments and parameter sampling.
@@ -39,6 +58,8 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 ## Pedestrian and crowd simulation
 
+*Locomotion models and simulators for people walking through shared space.*
+
 - [JuPedSim](https://github.com/PedestrianDynamics/jupedsim) - Pedestrian dynamics simulator with a Python interface and several operational models, including collision-free speed and social force models.
 - [lightsfm](https://github.com/robotics-upo/lightsfm) - Lightweight C++ library implementing the social force model for pedestrian motion.
 - [Menge](https://github.com/MengeCrowdSim/Menge) - C++ crowd simulation framework that splits goal selection, path planning and local collision avoidance into interchangeable components.
@@ -52,6 +73,8 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [Vadere](https://gitlab.lrz.de/vadere/vadere) - Java framework for microscopic pedestrian and crowd simulation, with several locomotion models and visualisation and analysis tools.
 
 ## Social navigation among people
+
+*Simulators and benchmarks that place a robot among simulated pedestrians and score how it behaves.*
 
 - [Arena-Rosnav](https://github.com/Arena-Rosnav/arena-rosnav) - ROS-based platform for training and benchmarking classical and deep-RL robot navigation planners in simulated environments with pedestrians.
 - [CrowdNav](https://github.com/vita-epfl/CrowdNav) - Crowd simulator and deep-RL policies, including CADRL and SARL, for robot navigation among simulated pedestrians.
@@ -68,6 +91,8 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 ## Multi-agent reinforcement-learning environments
 
+*Environments and APIs for training many learning agents together.*
+
 - [BenchMARL](https://github.com/facebookresearch/BenchMARL) - Library for benchmarking multi-agent reinforcement-learning algorithms on tasks such as VMAS, MPE, SMACv2 and Melting Pot with shared configurations.
 - [DeepMind Lab2D](https://github.com/google-deepmind/lab2d) - C++ and Lua engine for defining 2D grid-world environments, used as the basis of Melting Pot.
 - [Flatland](https://github.com/flatland-association/flatland-rl) - Multi-agent environment for scheduling and rerouting trains on a grid railway network.
@@ -81,6 +106,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [Overcooked-AI](https://github.com/HumanCompatibleAI/overcooked_ai) - Cooperative kitchen environment for studying coordination between agents and between agents and humans.
 - [PettingZoo](https://github.com/Farama-Foundation/PettingZoo) - Standard Python API for multi-agent reinforcement-learning environments, with reference environments.
 - [POGEMA](https://github.com/Cognitive-AI-Systems/pogema) - Partially observable grid environment for many agents, used to train and benchmark learned multi-agent path finding.
+- [PopGen](https://github.com/darg-labs/popgen) - Seeded population simulator in Rust with Gymnasium and PettingZoo environments in which an agent acts among a simulated population in a spatial world, for example finding cooperative partners by district or commuting through congestion, with rewards computed by the simulator (maintained by the list authors).
 - [RWARE](https://github.com/semitable/robotic-warehouse) - Multi-robot warehouse environment in which robots cooperate to fetch and deliver requested shelves.
 - [Sequential Social Dilemma Games](https://github.com/eugenevinitsky/sequential_social_dilemma_games) - Grid-world environments such as Harvest and Cleanup for studying cooperation in multi-agent reinforcement learning.
 - [SMACv2](https://github.com/oxwhirl/smacv2) - Cooperative StarCraft II micromanagement benchmark with randomised start positions and unit types.
@@ -88,6 +114,8 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [VMAS](https://github.com/proroklab/VectorizedMultiAgentSimulator) - Vectorised 2D physics simulator in PyTorch with a set of multi-robot scenarios for multi-agent reinforcement learning.
 
 ## Multi-robot and swarm simulators
+
+*Simulators for fleets and swarms of robots.*
 
 - [ARGoS](https://github.com/ilpincy/argos3) - Parallel, multi-engine simulator for large swarms of heterogeneous robots.
 - [Crazyswarm2](https://github.com/IMRCLab/crazyswarm2) - ROS 2 software for flying swarms of Crazyflie quadcopters, with a simulation back-end for testing without hardware.
@@ -97,6 +125,8 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [WareMax](https://github.com/darg-labs/waremax) - Deterministic Rust simulator of a robotic mobile fulfilment warehouse in which a fleet of mobile robots carries inventory to pick stations, with Gymnasium environments and dispatching baselines (maintained by the list authors).
 
 ## Driving agent simulators
+
+*Simulators and scenario tools for vehicles interacting with other road users.*
 
 - [CARLA](https://github.com/carla-simulator/carla) - Open source simulator for autonomous driving research, with traffic managers for background vehicles and pedestrians and support for multiple controlled agents.
 - [CommonRoad-io](https://github.com/CommonRoad/commonroad-io) - Python tool to read, write and visualise CommonRoad traffic scenarios used as motion-planning benchmarks.
@@ -117,6 +147,8 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 ## Traffic and mobility simulators
 
+*Simulators of road networks, travellers and traffic control at city scale.*
+
 - [A/B Street](https://github.com/a-b-street/abstreet) - Traffic simulation and transport planning game for editing streets in real cities and observing the effect on trips.
 - [BEAM](https://github.com/LBNL-UCB-STI/beam) - Agent-based transport simulation built on MATSim, with multithreaded within-day simulation of interacting travellers and models of vehicle energy use.
 - [CityFlow](https://github.com/cityflow-project/CityFlow) - Multi-agent reinforcement-learning environment for large-scale city traffic signal control.
@@ -133,6 +165,8 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 ## LLM-driven generative agents
 
+*Simulations in which language models drive the behaviour of agents.*
+
 - [AgentSociety](https://github.com/tsinghua-fib-lab/AgentSociety) - Frameworks for LLM-based agent simulation and social science experiments, whose first version simulates a city with mobility, economic and social activity.
 - [AgentTorch](https://github.com/AgentTorch/AgentTorch) - PyTorch framework for differentiable, GPU-run simulations of large populations, with optional LLM-guided agent behaviour.
 - [AI Town](https://github.com/a16z-infra/ai-town) - Deployable starter kit for a virtual town in which LLM-driven characters live, chat and socialise.
@@ -145,6 +179,8 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 ## Trajectory datasets and analysis
 
+*Recorded trajectories of people and vehicles, with tools to load and analyse them.*
+
 - [OpenTraj](https://github.com/crowdbotp/OpenTraj) - Collection of human trajectory datasets with loaders and tools for comparing them on trajectory prediction.
 - [PedPy](https://github.com/PedestrianDynamics/PedPy) - Python library for analysing pedestrian trajectories, computing measures such as density, speed and flow.
 - [trajdata](https://github.com/NVlabs/trajdata) - Unified interface to many trajectory forecasting datasets for pedestrians and vehicles.
@@ -152,6 +188,8 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [Waymo Open Dataset](https://github.com/waymo-research/waymo-open-dataset) - Code and tutorials for the Waymo Open Dataset, including the motion data and the Sim Agents challenge (dataset under non-commercial terms).
 
 ## Papers
+
+*Papers behind the main methods, tools and benchmarks on this list.*
 
 - [Core Challenges of Social Robot Navigation: A Survey](https://arxiv.org/abs/2103.05668) - Survey of the open problems in social robot navigation and of how navigation among people is evaluated.
 - [Crowd-Robot Interaction: Crowd-aware Robot Navigation with Attention-based Deep Reinforcement Learning](https://arxiv.org/abs/1809.08835) - Paper introducing CrowdNav and an attention-based value network for navigating among simulated pedestrians.
@@ -171,21 +209,27 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 ## Related lists
 
+*Other curated lists that overlap with this one.*
+
 - [Awesome Interaction-Aware Trajectory Prediction](https://github.com/jiachenli94/Awesome-Interaction-Aware-Trajectory-Prediction) - Papers, datasets and code on trajectory prediction for pedestrians and vehicles.
 - [Awesome LLM Social Simulation](https://github.com/Wanying-He/awesome-llm-social-simulation) - Papers on social simulation with large language model agents.
 - [Awesome Social Navigation](https://github.com/ralyassi/awesome-social-navigation) - Resources and frameworks for socially aware robot navigation.
 - [Awesome Traffic Simulation](https://github.com/zachytong/Awesome-Traffic-Simulation) - Papers on traffic agent and scene simulation and generation for autonomous driving.
-- [Awesome Warehouse Simulation](https://github.com/darg-labs/awesome-warehouse-simulation) - Sibling list of warehouse simulators, multi-robot path finding, fleet control and optimisation tools.
+- [Awesome Warehouse Simulation](https://github.com/darg-labs/awesome-warehouse-simulation) - Sibling list of warehouse simulators, multi-robot path finding, fleet control and optimisation tools (maintained by the list authors).
 - [MARL Papers](https://github.com/LantaoYu/MARL-Papers) - Paper list on multi-agent reinforcement learning.
 
 ## Disclosure
 
-Entries marked "(maintained by the list authors)" are maintained by Darg Labs, which also maintains this list. They are held to the same inclusion criteria as every other entry and are not given priority in ordering.
+Darg Labs maintains this list and the six other lists in its physical-AI corpus, linked at the top. Entries marked "(maintained by the list authors)" are Darg Labs work: [PopGen](https://github.com/darg-labs/popgen), under Multi-agent reinforcement-learning environments, [WareMax](https://github.com/darg-labs/waremax), under Multi-robot and swarm simulators, and the sibling list Awesome Warehouse Simulation, under Related lists. They are held to the same inclusion criteria as every other entry and are not given priority in ordering.
 
 ## Contributing
 
-Contributions are welcome. Please read the [contribution guidelines](CONTRIBUTING.md) first.
+Contributions are welcome. Please read the [contribution guidelines](CONTRIBUTING.md) first. To suggest an entry without a pull request, use the [New entry form](https://github.com/darg-labs/awesome-spatial-agent-simulation/issues/new?template=new-entry.yml). Review and curation tasks that need no code are labelled [good first issue](https://github.com/darg-labs/awesome-spatial-agent-simulation/issues?q=is%3Aopen+label%3A%22good+first+issue%22) and are on the [Darg Labs roadmap](https://github.com/orgs/darg-labs/projects/1). Questions and ideas are welcome in [Darg Labs Discussions](https://github.com/orgs/darg-labs/discussions), where the [track threads](https://github.com/orgs/darg-labs/discussions/9) group contributor paths by topic.
 
 ## License
 
 To the extent possible under law, the contributors have waived all copyright and related rights to this list under [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/). Linked projects keep their own licences.
+
+---
+
+<sub>A Darg Labs list · Scotland, UK · <a href="https://github.com/darg-labs">github.com/darg-labs</a> · part of the Darg Labs physical-AI corpus</sub>
