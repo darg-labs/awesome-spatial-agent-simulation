@@ -4,7 +4,7 @@
 
 **A curated list of open source frameworks, simulators, reinforcement-learning environments, datasets and papers for simulating many agents that move and interact in space, and for learning in such simulations.**
 
-[![Links](https://github.com/darg-labs/awesome-spatial-agent-simulation/actions/workflows/links.yml/badge.svg)](https://github.com/darg-labs/awesome-spatial-agent-simulation/actions/workflows/links.yml)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Links](https://github.com/darg-labs/awesome-spatial-agent-simulation/actions/workflows/links.yml/badge.svg)](https://github.com/darg-labs/awesome-spatial-agent-simulation/actions/workflows/links.yml)
 
 [Contents](#contents) · [Disclosure](#disclosure) · [Contributing](#contributing) · [Suggest an entry](https://github.com/darg-labs/awesome-spatial-agent-simulation/issues/new?template=new-entry.yml) · [Discussions](https://github.com/orgs/darg-labs/discussions) · [Data (CSV)](data/corpus.csv)
 
