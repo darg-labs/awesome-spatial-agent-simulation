@@ -94,6 +94,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 *Environments and APIs for training many learning agents together.*
 
 - [BenchMARL](https://github.com/facebookresearch/BenchMARL) - Library for benchmarking multi-agent reinforcement-learning algorithms on tasks such as VMAS, MPE, SMACv2 and Melting Pot with shared configurations.
+- [DECOY](https://github.com/HATS-ICT/decoy) - Multi-agent simulator with a PettingZoo interface that abstracts Counter-Strike: Global Offensive into waypoint-level movement decisions, with combat outcomes resolved by models trained on tournament data.
 - [DeepMind Lab2D](https://github.com/google-deepmind/lab2d) - C++ and Lua engine for defining 2D grid-world environments, used as the basis of Melting Pot.
 - [Flatland](https://github.com/flatland-association/flatland-rl) - Multi-agent environment for scheduling and rerouting trains on a grid railway network.
 - [JaxMARL](https://github.com/bold-lab-ai/JaxMARL) - JAX implementations of multi-agent environments, including MPE, Overcooked and SMAX, together with baseline algorithms.
